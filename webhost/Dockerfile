@@ -1,4 +1,4 @@
-FROM node:22-bookworm-slim
+FROM node:24-trixie-slim
 
 RUN groupadd --gid 10000 webuser \
   && useradd --uid 10001 --gid webuser --shell /bin/bash --create-home webuser

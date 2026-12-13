@@ -607,7 +607,7 @@
     "clientAuthenticatorType" : "client-secret",
     "secret" : "xyNcensqT1FG0Zs0CMQtC1dDW1Vw1Luz",
     "redirectUris" : [ "http://www.product.example/callback" ],
-    "webOrigins" : [ ],
+    "webOrigins" : [ "http://www.product.example" ],
     "notBefore" : 0,
     "bearerOnly" : false,
     "consentRequired" : false,

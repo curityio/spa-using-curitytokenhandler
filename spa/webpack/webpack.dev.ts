@@ -1,12 +1,12 @@
 // import fs from 'fs';
 import path from 'path';
-import webpack from 'webpack';
+import {Configuration} from 'webpack';
 import {merge} from 'webpack-merge';
 import common from './webpack.common.js';
-import webpackDevServer from 'webpack-dev-server';
+import {Configuration as DevServerConfiguration} from "webpack-dev-server";
 
 const dirname = process.cwd();
-const devServer: webpackDevServer.Configuration = {
+const devServer: DevServerConfiguration = {
 
     /*server: {
         type: 'https',  
@@ -29,7 +29,7 @@ const devServer: webpackDevServer.Configuration = {
     },
 };
 
-const devConfig: webpack.Configuration = {
+const devConfig: Configuration = {
     mode: 'development',
     devServer,
 };
