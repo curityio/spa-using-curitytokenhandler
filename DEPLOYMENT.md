@@ -6,10 +6,10 @@ An example SPA demonstrating the code and deployment to integrate with token han
 
 The example deployment requires the following components:
 
-- Node.js 22+
+- Node.js 24+
 - Docker
 - jq
-- OpenSSL 3
+- OpenSSL 3+
 - Linux command line tools: envsubst and awk
 
 Edit your `/etc/hosts` file and add these entries:
