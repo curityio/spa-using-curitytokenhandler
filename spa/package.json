@@ -6,7 +6,7 @@
     "license": "Apache-2.0",
     "type": "module",
     "engines": {
-        "node": ">=22"
+        "node": ">=24"
     },
     "scripts": {
         "start": "NODE_OPTIONS='--import tsx' webpack serve --config webpack/webpack.dev.ts",
@@ -14,20 +14,23 @@
     },
     "dependencies": {
         "@curity/token-handler-js-assistant": "^1.1.0",
-        "react": "^19.2.3",
-        "react-dom": "^19.2.3"
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "devDependencies": {
-        "@types/node": "^22.13.14",
-        "@types/react": "^19.2.7",
-        "@types/react-dom": "^19.2.3",
+        "@types/node": "^24.19.4",
+        "@types/react": "^19.3.0",
+        "@types/react-dom": "^19.3.0",
         "copy-webpack-plugin": "^14.0.0",
-        "ts-loader": "^9.5.4",
-        "tsx": "^4.21.0",
-        "typescript": "^5.9.3",
-        "webpack": "^5.104.1",
-        "webpack-cli": "^6.0.1",
-        "webpack-dev-server": "^5.2.2",
+        "esbuild-loader": "^4.5.0",
+        "tsx": "^4.23.15",
+        "typescript": "^7.0.2",
+        "webpack": "^5.113.0",
+        "webpack-cli": "^7.3.1",
+        "webpack-dev-server": "^6.1.0",
         "webpack-merge": "^6.0.1"
+    },
+    "allowScripts": {
+        "esbuild": true
     }
 }
